@@ -79,4 +79,4 @@ The classes are imbalanced: Stable is about 77% of the held-out observations. Re
 
 ## Source files
 
-This repository was assembled from the two CSVs, the XGBoost/other-model notebook, the CatBoost notebook, and the 32-page project presentation supplied by the project owner. No news dataset is used.
+This repository was assembled from the two CSVs, the XGBoost/other-model notebook, the CatBoost notebook, and the 32-page project presentation supplied by Philips Dang and the UC Berkeley Data 198 Project Group.
